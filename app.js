@@ -50,7 +50,7 @@
     var a = document.getElementById(id); if (!a) return;
     if (!S.whatsapp) { a.hidden = true; return; }
     a.href = waUrl(hello);
-    if (id === "waLink2") a.textContent = "WhatsApp " + (S.whatsappShown || "");
+    if (id === "waLink2") a.textContent = "WhatsApp";
   });
   var mail = $("#mailLink"); if (mail) { if (S.email) { mail.href = "mailto:" + S.email; mail.textContent = S.email; } else mail.hidden = true; }
   var call = $("#callLink"); if (call) { if (S.callUrl) call.href = S.callUrl; else call.hidden = true; }

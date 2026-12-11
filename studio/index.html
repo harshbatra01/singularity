@@ -145,7 +145,7 @@ button:focus-visible,a:focus-visible,.panel:focus-visible{outline:2px solid var(
 .sticky b{font-family:var(--display);font-size:1.35rem;letter-spacing:-.02em;line-height:1.05;display:block}
 .sticky .sn{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;color:rgba(22,23,26,.6)}
 .reel.vert .scr{aspect-ratio:9/16}
-.faqjump{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none}
+.faqjump{display:block;width:fit-content;margin-top:20px;font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none}
 .faq{scroll-margin-top:90px}
 .faq details{border-top:1px solid var(--line)}
 .faq details:last-child{border-bottom:1px solid var(--line)}
@@ -765,7 +765,7 @@ function openDetail(i,zo){
       <div class="it box" style="--c:1 / span 8;--r:-.5deg"><h4>How every project runs</h4><div class="proc">${proc}</div></div>
       <div class="it t-note red" style="--c:9 / span 4;--r:3deg;--dy:30px">idea → final cut, all in one place</div>
       <div class="it contact" style="--c:2 / span 10;--r:-.6deg"><h3>Let's make your next video.</h3>
-        <div class="row">${`<a href="${CALL}" target="_blank" rel="noopener">Book a 30-min call</a><a class="ghost" href="${WA}" target="_blank" rel="noopener">Text "Hi" on WhatsApp</a><span class="num">${WANUM}</span>`}</div></div>
+        <div class="row">${`<a href="${CALL}" target="_blank" rel="noopener">Book a 30-min call</a><a class="ghost" href="${WA}" target="_blank" rel="noopener">Text "Hi" on WhatsApp</a>`}</div></div>
       <div class="dnav"><button id="dprev"><small>← Previous zone</small>${prev.title}</button><button id="dnext"><small>Next zone →</small>${next.title}</button></div>
     </div>`;
   detail.scrollTop=0; document.body.classList.add('zone-open'); detail.classList.add('open'); detail.setAttribute('aria-hidden','false'); detailOpen=true;
@@ -807,7 +807,7 @@ function openAbout(){
       <div class="it sticky" style="--c:9 / span 4;--r:3deg;background:var(--p)"><b>Less than 4 hours a week</b><span>You discuss ideas on a call and show up for the shoot. We handle the rest.</span></div>
       <div class="it ab-card" style="--c:1 / span 7;--r:-.4deg"><h4>Get in touch</h4>
         <div class="ab-rows">
-          <div class="ab-row"><span class="k">Phone · WhatsApp</span><span class="v">${WANUM}</span><span class="acts"><button type="button" data-copy="${WANUM.replace(/\s/g,'')}">Copy</button><a href="${WA}" target="_blank" rel="noopener">WhatsApp</a></span></div>
+          <div class="ab-row"><span class="k">WhatsApp</span><span class="v">Text "Hi" to start</span><span class="acts"><a href="${WA}" target="_blank" rel="noopener">WhatsApp</a></span></div>
           <div class="ab-row"><span class="k">Email</span><span class="v">${EMAIL}</span><span class="acts"><button type="button" data-copy="${EMAIL}">Copy</button><a href="mailto:${EMAIL}">Email</a></span></div>
           <div class="ab-row"><span class="k">Book a call</span><span class="v">30 minutes, your pick of time</span><span class="acts"><a href="${CALL}" target="_blank" rel="noopener">Open calendar</a></span></div>
         </div>
@@ -820,7 +820,7 @@ function openAbout(){
       <div class="it box" style="--c:7 / span 6;--r:-.5deg"><h4>How every project runs</h4><div class="proc">${proc}</div></div>
       <div class="it ab-partners" style="--c:1 / span 12">Distribution partner: Clipency</div>
       <div class="it contact" style="--c:2 / span 10;--r:-.6deg"><h3>Let's make your next video.</h3>
-        <div class="row"><a href="${CALL}" target="_blank" rel="noopener">Book a 30-min call</a><a class="ghost" href="${WA}" target="_blank" rel="noopener">Text "Hi" on WhatsApp</a><span class="num">${WANUM}</span></div></div>
+        <div class="row"><a href="${CALL}" target="_blank" rel="noopener">Book a 30-min call</a><a class="ghost" href="${WA}" target="_blank" rel="noopener">Text "Hi" on WhatsApp</a></div></div>
     </div>`;
   detail.scrollTop=0; document.body.classList.add('zone-open'); detail.classList.add('open'); detail.setAttribute('aria-hidden','false'); detailOpen=true;
   detail.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>copyText(b.dataset.copy,b));
